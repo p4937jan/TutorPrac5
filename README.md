@@ -1,0 +1,1 @@
+This system now uses config.json for configuration settings.
